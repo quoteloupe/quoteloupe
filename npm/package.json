@@ -1,0 +1,11 @@
+{
+  "name": "quoteloupe",
+  "version": "1.0.0",
+  "description": "HVAC quote checklist and comparison helpers from QuoteLoupe (California, USA)",
+  "main": "index.js",
+  "homepage": "https://quoteloupe.com/",
+  "author": "Alex Smith <quoteloupe@gmail.com> (https://quoteloupe.com/)",
+  "license": "MIT",
+  "keywords": ["hvac", "quote", "checklist", "california"],
+  "files": ["index.js", "README.md", "LICENSE"]
+}
